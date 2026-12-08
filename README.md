@@ -1098,10 +1098,10 @@ npm run build
 
 | Field | Details |
 |---|---|
-| Developer | `YOUR NAME` |
-| GitHub | `https://github.com/YOUR_GITHUB_USERNAME` |
-| LinkedIn | `YOUR_LINKEDIN_PROFILE_URL` |
-| Contact | `YOUR_EMAIL_ADDRESS` |
+| Developer | `Vishal Prajapati` |
+| GitHub | `[https://github.com/YOUR_GITHUB_USERNAM](https://github.com/vistech703/GrowthMind_AI)` |
+| LinkedIn | `(https://www.linkedin.com/in/vishal-prajapati-abb62931a?)` |
+| Contact | `vp732111@gmail.com` |
 
 ---
 
