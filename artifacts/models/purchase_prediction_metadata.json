@@ -1,0 +1,17 @@
+{
+    "model_name": "XGBoost",
+    "task": "binary_classification",
+    "n_estimators": 300,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "random_state": 42,
+    "tree_method": "hist",
+    "training_rows": 160000,
+    "processed_features": 155,
+    "classification_threshold": 0.17178063094615936,
+    "threshold_source": "OOF_predictions",
+    "prediction_file": "purchase_prediction.csv"
+}

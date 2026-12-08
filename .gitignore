@@ -1,0 +1,48 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+
+# Project data and generated files
+data/
+# Ignore generated artifacts by default
+/artifacts/*
+
+# Allow only required trained ML models
+!/artifacts/models/
+/artifacts/models/*
+
+!/artifacts/models/purchase_prediction_xgboost.json
+!/artifacts/models/purchase_prediction_preprocessor.joblib
+!/artifacts/models/purchase_prediction_metadata.json
+
+!/artifacts/models/churn_proxy_xgboost.json
+!/artifacts/models/churn_proxy_preprocessor.joblib
+!/artifacts/models/churn_proxy_metadata.json
+backup_before_chat_integration/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+*.before_*
+
+*.backup-*
+*.backup_*
